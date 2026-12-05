@@ -17,13 +17,12 @@ window.themeBasedDucks = {
                 { label: "Why ducks sleep with one eye open", url: "https://www.youtube.com/shorts/jdOXzicRDtw" },
                 { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
             ],
-            context: "Lupo's owner says his pet duck is as smart as a dog. Scientists who study ducks point to social learning, memory and problem-solving. But 'smart' is hard to measure, and a duck shows it in different ways from a dog.",
-            instructions: "Write an article for your school magazine.\n\nAnswer the question: are ducks as smart as dogs?\n\nInclude:\n• 3 examples of intelligent duck behaviour\n• one comparison with dogs\n• a clear answer, even if it is 'it depends'",
+            context: "Lupo's owner says his pet duck is as smart as a dog. Scientists say ducks can learn, remember and solve problems. But a duck shows its intelligence in different ways from a dog.",
+            instructions: "Write an article for your school magazine.\n\nAre ducks as smart as dogs?\n\nInclude:\n• 3 examples of smart duck behaviour\n• 1 comparison with dogs\n• your answer",
             successCriteria: [
-                "3 examples of duck intelligence",
-                "1 clear comparison with dogs",
-                "A clear answer, supported by evidence",
-                "Facts separated from opinion"
+                "3 examples of smart behaviour",
+                "1 comparison with dogs",
+                "A clear answer"
             ],
             questions: [],
             vocab: [
@@ -48,13 +47,12 @@ window.themeBasedDucks = {
                 { label: "A self-sustaining duck egg farm", url: "https://www.youtube.com/shorts/UdANgLlqJjc" },
                 { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
             ],
-            context: "Ducks lay large, rich eggs, and one breed can beat a commercial chicken. Yet chicken eggs fill almost every supermarket. The answer is about farming systems, water, collection and price — not flavour.",
-            instructions: "Write an article for your school magazine.\n\nExplain why duck eggs are less common than chicken eggs.\n\nInclude:\n• 3 reasons\n• one number or fact for each reason\n• one reason a shopper might still choose duck eggs",
+            context: "Ducks lay large, rich eggs, and one breed can beat a farm chicken. Yet chicken eggs fill almost every supermarket. The answer is about farming, water and price — not taste.",
+            instructions: "Write an article for your school magazine.\n\nWhy are duck eggs less common than chicken eggs?\n\nInclude:\n• 3 reasons\n• 1 fact for each reason\n• 1 reason to choose duck eggs",
             successCriteria: [
-                "3 clear reasons",
-                "A fact or number for each reason",
-                "1 reason to choose duck eggs",
-                "A clear conclusion"
+                "3 reasons",
+                "1 fact for each reason",
+                "1 reason to choose duck eggs"
             ],
             questions: [],
             vocab: [
@@ -77,13 +75,12 @@ window.themeBasedDucks = {
                 { label: "The world of waterfowl — ducks, swans and geese", url: "https://www.youtube.com/watch?v=sZ5OgzZH7KI&t=17s" },
                 { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
             ],
-            context: "Ducks, swans and geese are all waterfowl, so they share webbed feet and waterproof feathers. On a gameshow, your friend will not have time to check every detail. The fastest clues are size, neck length and bill shape: swans are the largest with the longest neck, geese are heavy-bodied with a neck shorter than a swan's but longer than a duck's, and ducks are the smallest with broad bills.",
-            instructions: "Write a message to your friend.\n\nShe has never seen a duck, a swan or a goose, and she will be on a gameshow very soon.\n\nInclude:\n• 3 differences she can spot quickly\n• one pair that is easy to confuse, and how to tell them apart\n• one memory trick to use under pressure",
+            context: "Ducks, swans and geese are all waterfowl, so they share webbed feet and waterproof feathers. On a gameshow, your friend will not have time to check every detail.",
+            instructions: "Write a message to your friend.\n\nShe has never seen a duck, a swan or a goose. She will be on a gameshow soon.\n\nInclude:\n• 3 quick differences\n• 1 confusing pair and how to tell them apart\n• 1 memory trick",
             successCriteria: [
                 "3 quick differences",
                 "1 confusing pair explained",
-                "1 memory trick",
-                "Friendly, urgent tone for a friend"
+                "1 memory trick"
             ],
             questions: [],
             vocab: [
@@ -101,20 +98,18 @@ window.themeBasedDucks = {
         },
         {
             id: "opinion-foie-gras-and-balut",
-            title: "Opinion — foie gras and balut: where should we draw the line?",
+            title: "Opinion — should foie gras and balut be banned?",
             watchLinks: [
                 { label: "What force-feeding does to a duck's liver", url: "https://www.youtube.com/shorts/5cIBz5tByGU" },
                 { label: "Balut — a fertilised duck egg", url: "https://youtu.be/2MJvug6QOgA?t=14" },
                 { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
             ],
-            context: "Foie gras and balut are traditional foods that involve ducks in ways some people find cruel. A good opinion piece separates facts from feelings and treats other cultures with respect.",
-            instructions: "Write an opinion piece for your school magazine.\n\nShould some traditional duck dishes be banned?\n\nInclude:\n• what happens in force-feeding and in making balut\n• 2 arguments for a ban and 2 against\n• your own view, with one rule you would support",
+            context: "Foie gras and balut are traditional duck foods. Some people think they are cruel. Others say they are an important part of culture.",
+            instructions: "Write an opinion piece for your school magazine.\n\nShould some traditional duck dishes be banned?\n\nInclude:\n• what force-feeding and balut are\n• 2 reasons for a ban and 2 against\n• your view and 1 rule",
             successCriteria: [
-                "Both practices explained",
-                "2 arguments for and 2 against",
-                "A clear personal view",
-                "1 practical rule proposed",
-                "Respectful tone about other cultures"
+                "Both foods explained",
+                "2 reasons for and 2 against",
+                "Your view and 1 rule"
             ],
             questions: [],
             vocab: [
