@@ -71,34 +71,32 @@ window.themeBasedDucks = {
             ]
         },
         {
-            id: "review-duck-egg-vs-chicken-egg",
-            title: "Review — duck egg vs chicken egg: a taste test",
+            id: "guide-duck-swan-or-goose",
+            title: "Guide — duck, swan or goose? A gameshow crash course",
             watchLinks: [
-                { label: "Duck egg vs chicken egg — taste test", url: "https://www.youtube.com/shorts/h_5BWRrAZGw" },
-                { label: "What exactly is an egg yolk?", url: "https://www.youtube.com/shorts/mgKAqIYWzpE" },
-                { label: "How Chinese duck farmers use 'bad eggs'", url: "https://www.youtube.com/shorts/t4FBC0gXw0s" },
+                { label: "The world of waterfowl — ducks, swans and geese", url: "https://www.youtube.com/watch?v=sZ5OgzZH7KI&t=17s" },
                 { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
             ],
-            context: "A fair taste test uses the same cooking method and no seasoning. Tasters look at the yolk, smell, texture and taste. Duck eggs are often richer and creamier; chicken eggs are milder and cheaper.",
-            instructions: "Write a review for your school food blog.\n\nDescribe a blind taste test between a duck egg and a chicken egg.\n\nInclude:\n• how you set up the test fairly\n• 3 differences you noticed\n• a winner, with a reason\n• one Chinese duck egg dish you would recommend",
+            context: "Ducks, swans and geese are all waterfowl, so they share webbed feet and waterproof feathers. On a gameshow, your friend will not have time to check every detail. The fastest clues are size, neck length and bill shape: swans are the largest with the longest neck, geese are heavy-bodied with a neck shorter than a swan's but longer than a duck's, and ducks are the smallest with broad bills.",
+            instructions: "Write a message to your friend.\n\nShe has never seen a duck, a swan or a goose, and she will be on a gameshow very soon.\n\nInclude:\n• 3 differences she can spot quickly\n• one pair that is easy to confuse, and how to tell them apart\n• one memory trick to use under pressure",
             successCriteria: [
-                "A fair test explained",
-                "3 differences noticed",
-                "A clear winner and reason",
-                "1 Chinese duck egg dish recommended"
+                "3 quick differences",
+                "1 confusing pair explained",
+                "1 memory trick",
+                "Friendly, urgent tone for a friend"
             ],
             questions: [],
             vocab: [
-                { en: "blind", cn: "盲測的" },
-                { en: "yolk", cn: "蛋黃" },
-                { en: "texture", cn: "口感" },
-                { en: "creamy", cn: "幼滑的" },
-                { en: "rich", cn: "濃郁的" },
-                { en: "mild", cn: "清淡的" },
-                { en: "score", cn: "評分" },
+                { en: "waterfowl", cn: "水鳥" },
+                { en: "webbed", cn: "有蹼的" },
+                { en: "plumage", cn: "羽毛" },
+                { en: "bill", cn: "鳥嘴" },
+                { en: "neck", cn: "頸" },
+                { en: "size", cn: "大小" },
+                { en: "recognise", cn: "認出" },
                 { en: "compare", cn: "比較" },
-                { en: "recommend", cn: "推薦" },
-                { en: "dish", cn: "菜式" }
+                { en: "confuse", cn: "混淆" },
+                { en: "memory", cn: "記憶" }
             ]
         },
         {
@@ -130,66 +128,6 @@ window.themeBasedDucks = {
                 { en: "culture", cn: "文化" },
                 { en: "cruelty", cn: "殘酷" },
                 { en: "rule", cn: "規則" }
-            ]
-        },
-        {
-            id: "guide-self-sustaining-duck-farm",
-            title: "Guide — build a farm that runs itself",
-            watchLinks: [
-                { label: "A self-sustaining duck egg farm", url: "https://www.youtube.com/shorts/UdANgLlqJjc" },
-                { label: "How a duck lays an egg", url: "https://www.youtube.com/shorts/CPFLBIm5Q0s" },
-                { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
-            ],
-            context: "A sustainable duck farm reuses water and food: duckweed feeds the ducks, tilapia clean the pond, and rainwater tops it up. The design saves money but needs space and daily care.",
-            instructions: "Write a guide for your school sustainability club.\n\nDesign a small duck egg farm that reuses as much as possible.\n\nInclude:\n• a diagram in words of the loop (food, water, waste)\n• 3 jobs the farmer must do each day\n• one cost and one limitation",
-            successCriteria: [
-                "The loop explained clearly",
-                "3 daily jobs",
-                "1 cost and 1 limitation",
-                "Realistic for a small space"
-            ],
-            questions: [],
-            vocab: [
-                { en: "sustainable", cn: "可持續的" },
-                { en: "duckweed", cn: "浮萍" },
-                { en: "tilapia", cn: "羅非魚" },
-                { en: "pond", cn: "池塘" },
-                { en: "loop", cn: "循環" },
-                { en: "waste", cn: "廢物" },
-                { en: "harvest", cn: "收成" },
-                { en: "cost", cn: "成本" },
-                { en: "labour", cn: "勞動" },
-                { en: "limitation", cn: "限制" }
-            ]
-        },
-        {
-            id: "blog-duck-noun-verb-sound",
-            title: "Blog — 'duck' is a noun, a verb and a sound",
-            watchLinks: [
-                { label: "English verbs: DUCK", url: "https://www.youtube.com/shorts/vShg_49tqP0" },
-                { label: "What is sidechaining? (drum ducking)", url: "https://www.youtube.com/shorts/yr5UmkjM_ww" },
-                { label: "Ducks (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=Ducks" }
-            ],
-            context: "The word 'duck' can name a bird, mean 'lower your head', or describe turning music down. English is full of these homographs, and music producers use 'ducking' every day.",
-            instructions: "Write a short blog post for your class blog.\n\nExplain three different meanings of 'duck'.\n\nInclude:\n• one example sentence for each meaning\n• one tip to help a learner remember them\n• a funny title",
-            successCriteria: [
-                "3 different meanings",
-                "3 example sentences",
-                "1 memory tip",
-                "A funny title"
-            ],
-            questions: [],
-            vocab: [
-                { en: "homograph", cn: "同形異義詞" },
-                { en: "verb", cn: "動詞" },
-                { en: "noun", cn: "名詞" },
-                { en: "lower", cn: "降低" },
-                { en: "avoid", cn: "避開" },
-                { en: "volume", cn: "音量" },
-                { en: "bass", cn: "低音" },
-                { en: "sidechain", cn: "側鏈（壓縮）" },
-                { en: "meaning", cn: "意思" },
-                { en: "context", cn: "語境" }
             ]
         }
     ]
