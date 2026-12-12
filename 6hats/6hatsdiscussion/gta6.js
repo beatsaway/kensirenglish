@@ -63,6 +63,60 @@ window.sixHatSets = [
     ]
   },
   {
+    title: "💸 GTA Online: what is it really worth?",
+    links: [
+      { url: "https://www.youtube.com/shorts/gJcy5wcfhvc", label: "How much everything in GTA Online costs" },
+      { url: "https://www.youtube.com/shorts/rhu-CI4CykY", label: "Things I regret buying in GTA" },
+      { url: "https://www.youtube.com/shorts/kazIJmsCvf4", label: "5 reasons you need a facility" }
+    ],
+    articleText:
+      "<p>One player added up every car, property, weapon and shirt in GTA Online. The total was about $1 billion, and $100 million buys less than 10%. Daily fees can take $50,000 before you even move. Another player regrets a $900,000 car that cannot reverse, and a facility costs $3 million before the orbital cannon. The clips ask a simple question: when is a game purchase worth it?</p>",
+    vocablist: [
+      { word: "billion", translation: "十億", emoji: "💰" },
+      { word: "grind", translation: "刷資源", emoji: "🔁" },
+      { word: "fee", translation: "費用", emoji: "🧾" },
+      { word: "regret", translation: "後悔", emoji: "😖" },
+      { word: "facility", translation: "設施", emoji: "🏗️" },
+      { word: "worth", translation: "值得", emoji: "⚖️" }
+    ],
+    vocabex:
+      "The total cost is about $1 <span class='vocab-blank' data-answer='billion'></span>. Players <span class='vocab-blank' data-answer='grind'></span> for money and still pay a daily <span class='vocab-blank' data-answer='fee'></span>. One player <span class='vocab-blank' data-answer='regret'></span>s a $900,000 car; another defends a $3 million <span class='vocab-blank' data-answer='facility'></span>. The real question is <span class='vocab-blank' data-answer='worth'></span>.",
+    questions: [
+      { emoji: "📊", text: "What is the total cost of everything in GTA Online?", hat: "white-hat", hatLabel: "White Hat" },
+      { emoji: "😊", text: "Which purchase in the clips would you regret most?", hat: "red-hat", hatLabel: "Red Hat" },
+      { emoji: "🌟", text: "Why might players still enjoy grinding for expensive items?", hat: "yellow-hat", hatLabel: "Yellow Hat" },
+      { emoji: "⚠️", text: "What problems come from prices this high?", hat: "black-hat", hatLabel: "Black Hat" },
+      { emoji: "💡", text: "Design a fairer way to price one item in the game.", hat: "green-hat", hatLabel: "Green Hat" },
+      { emoji: "📋", text: "Rank the purchases: need, nice to have, or waste of money.", hat: "blue-hat", hatLabel: "Blue Hat" }
+    ]
+  },
+  {
+    title: "🖥️ Old tech, new game?",
+    links: [
+      { url: "https://www.youtube.com/shorts/ZGAquKMcMj8", label: "What is really going on with GTA V's Enhanced Edition?" }
+    ],
+    articleText:
+      "<p>GTA V's Enhanced Edition added ray tracing, 4K and sharper reflections. This clip says the technology came from Red Dead Redemption 2's graphics engine. Rockstar owns both games, so is reusing code 'stealing' or smart engineering? The same question will follow GTA 6.</p>",
+    vocablist: [
+      { word: "enhanced", translation: "增強的", emoji: "✨" },
+      { word: "ray tracing", translation: "光線追蹤", emoji: "🔦" },
+      { word: "engine", translation: "引擎", emoji: "⚙️" },
+      { word: "code", translation: "程式碼", emoji: "💻" },
+      { word: "reuse", translation: "重用", emoji: "♻️" },
+      { word: "innovation", translation: "創新", emoji: "💡" }
+    ],
+    vocabex:
+      "The <span class='vocab-blank' data-answer='enhanced'></span> edition added <span class='vocab-blank' data-answer='ray tracing'></span> and 4K. The clip says the graphics <span class='vocab-blank' data-answer='engine'></span> and <span class='vocab-blank' data-answer='code'></span> came from another game. Is that <span class='vocab-blank' data-answer='reuse'></span> or real <span class='vocab-blank' data-answer='innovation'></span>?",
+    questions: [
+      { emoji: "📊", text: "What visual upgrades did the Enhanced Edition add?", hat: "white-hat", hatLabel: "White Hat" },
+      { emoji: "😊", text: "Does knowing the tech was reused change how you feel about the game?", hat: "red-hat", hatLabel: "Red Hat" },
+      { emoji: "🌟", text: "Why is reusing an engine good for a company?", hat: "yellow-hat", hatLabel: "Yellow Hat" },
+      { emoji: "⚠️", text: "When does reused tech start to feel old?", hat: "black-hat", hatLabel: "Black Hat" },
+      { emoji: "💡", text: "What new feature would make a re-release feel worth it?", hat: "green-hat", hatLabel: "Green Hat" },
+      { emoji: "📋", text: "Make a list: what is new, what is reused, what is unknown.", hat: "blue-hat", hatLabel: "Blue Hat" }
+    ]
+  },
+  {
     title: "🕵️ 0:00 — Rockstar and data ownership",
     links: [
       { url: "https://youtu.be/kgUpNgCusLY?t=0", label: "0:00 — Rockstar and data ownership" }

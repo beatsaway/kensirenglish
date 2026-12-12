@@ -158,6 +158,64 @@ window.themeBasedGTA6 = {
                 { en: "decade", cn: "十年" },
                 { en: "wait", cn: "等待" }
             ]
+        },
+        {
+            id: "review-gta-online-worth-the-money",
+            title: "Review — is GTA Online worth the money?",
+            watchLinks: [
+                { label: "How much everything in GTA Online costs", url: "https://www.youtube.com/shorts/gJcy5wcfhvc" },
+                { label: "Things I regret buying in GTA", url: "https://www.youtube.com/shorts/rhu-CI4CykY" },
+                { label: "5 reasons you need a facility", url: "https://www.youtube.com/shorts/kazIJmsCvf4" },
+                { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
+            ],
+            context: "One player added up everything in GTA Online and got about $1 billion. A single car can cost $900,000, and a facility costs $3 million. The clips ask whether the game's prices are fair.",
+            instructions: "Write a review for your school gaming blog.\n\nIs GTA Online worth the money?\n\nYou could include:\n• some prices from the clips\n• one good buy and one bad buy\n• your overall view",
+            successCriteria: [
+                "Some prices from the clips",
+                "One good buy and one bad buy",
+                "Your overall view"
+            ],
+            questions: [],
+            vocab: [
+                { en: "billion", cn: "十億" },
+                { en: "grind", cn: "刷資源" },
+                { en: "fee", cn: "費用" },
+                { en: "regret", cn: "後悔" },
+                { en: "facility", cn: "設施" },
+                { en: "worth", cn: "值得" },
+                { en: "upgrade", cn: "升級" },
+                { en: "value", cn: "價值" },
+                { en: "spend", cn: "花費" },
+                { en: "fair", cn: "公平的" }
+            ]
+        },
+        {
+            id: "article-old-tech-new-game",
+            title: "Article — old tech, new game?",
+            watchLinks: [
+                { label: "What is really going on with GTA V's Enhanced Edition?", url: "https://www.youtube.com/shorts/ZGAquKMcMj8" },
+                { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
+            ],
+            context: "GTA V's Enhanced Edition added ray tracing and 4K, but a clip says the tech came from Red Dead Redemption 2. Rockstar owns both games, so is this stealing or smart reuse?",
+            instructions: "Write an article for your school magazine.\n\nIs reusing old technology a bad thing?\n\nYou could include:\n• what the Enhanced Edition added\n• a reason companies reuse game engines\n• what you think",
+            successCriteria: [
+                "What the edition added",
+                "A reason companies reuse tech",
+                "What you think"
+            ],
+            questions: [],
+            vocab: [
+                { en: "enhanced", cn: "增強的" },
+                { en: "ray tracing", cn: "光線追蹤" },
+                { en: "engine", cn: "引擎" },
+                { en: "code", cn: "程式碼" },
+                { en: "reuse", cn: "重用" },
+                { en: "innovation", cn: "創新" },
+                { en: "upgrade", cn: "升級" },
+                { en: "release", cn: "推出" },
+                { en: "original", cn: "原本的" },
+                { en: "effort", cn: "努力" }
+            ]
         }
     ]
 };
