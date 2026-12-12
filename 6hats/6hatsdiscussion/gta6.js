@@ -271,5 +271,34 @@ window.sixHatSets = [
       { emoji: "💡", text: "How would you fact-check it in 10 minutes?", hat: "green-hat", hatLabel: "Green Hat" },
       { emoji: "📋", text: "Write a headline that is accurate whether the story is true or false.", hat: "blue-hat", hatLabel: "Blue Hat" }
     ]
+  },
+  {
+    title: "🐾 Animals in GTA 6 — the GTA jury",
+    links: [
+      { url: "https://youtu.be/Is0geNyXdRc?t=0", label: "0:00 — the GTA jury begins" },
+      { url: "https://youtu.be/Is0geNyXdRc?t=102", label: "1:42 — reviewing the clips" },
+      { url: "https://youtu.be/Is0geNyXdRc?t=175", label: "2:55 — real laws, virtual animals" },
+      { url: "https://youtu.be/Is0geNyXdRc?t=1182", label: "19:42 — what Maya concludes" }
+    ],
+    articleText:
+      "<p>GTA 6 gives players the freedom to interact with animals. Streamer Maya watched clips of other streamers treating animals badly in the game and held a 'GTA jury'. She jokes about Florida's animal protection laws, but the questions are serious: does harming a virtual animal matter? What do streamers teach their audiences? And where is the line between a game and real life?</p>",
+    vocablist: [
+      { word: "virtual", translation: "虛擬的", emoji: "🕹️" },
+      { word: "cruelty", translation: "殘酷", emoji: "⚠️" },
+      { word: "audience", translation: "觀眾", emoji: "👥" },
+      { word: "influence", translation: "影響", emoji: "📣" },
+      { word: "responsibility", translation: "責任", emoji: "🛡️" },
+      { word: "respect", translation: "尊重", emoji: "🙇" }
+    ],
+    vocabex:
+      "A <span class='vocab-blank' data-answer='virtual'></span> animal cannot feel pain, but <span class='vocab-blank' data-answer='cruelty'></span> in a game can still shock an <span class='vocab-blank' data-answer='audience'></span>. Streamers have <span class='vocab-blank' data-answer='influence'></span> over young viewers, so they have a <span class='vocab-blank' data-answer='responsibility'></span> to show <span class='vocab-blank' data-answer='respect'></span>.",
+    questions: [
+      { emoji: "📊", text: "What is the 'GTA jury' reviewing?", hat: "white-hat", hatLabel: "White Hat" },
+      { emoji: "😊", text: "How does watching animal harm in a game make you feel?", hat: "red-hat", hatLabel: "Red Hat" },
+      { emoji: "🌟", text: "Why might a streamer include animal clips in a video?", hat: "yellow-hat", hatLabel: "Yellow Hat" },
+      { emoji: "⚠️", text: "What is the difference between hurting a virtual animal and a real one?", hat: "black-hat", hatLabel: "Black Hat" },
+      { emoji: "💡", text: "Write a fair rule for how players should treat animals in games.", hat: "green-hat", hatLabel: "Green Hat" },
+      { emoji: "📋", text: "Put the video's parts in order: the jury, the clips, the laws, the conclusion.", hat: "blue-hat", hatLabel: "Blue Hat" }
+    ]
   }
 ];
