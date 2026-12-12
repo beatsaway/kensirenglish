@@ -18,11 +18,11 @@ window.themeBasedGTA6 = {
                 { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
             ],
             context: "GTA 5 came out in 2013. Fans waited more than a decade for the next game. The recap shorts show how much the world changed, and a CEO clip claims to explain the delay.",
-            instructions: "Write an article for your school magazine.\n\nWhy did GTA 6 take so long to make?\n\nInclude:\n• 3 possible reasons\n• 1 example of how gaming changed\n• your view on the wait",
+            instructions: "Write an article for your school magazine.\n\nWhy did GTA 6 take so long to make?\n\nYou could include:\n• some possible reasons\n• an example of how gaming changed\n• what you think about the wait",
             successCriteria: [
-                "3 reasons",
-                "1 example of change",
-                "Your view on the wait"
+                "Some reasons for the wait",
+                "An example of change",
+                "Your own view"
             ],
             questions: [],
             vocab: [
@@ -49,11 +49,11 @@ window.themeBasedGTA6 = {
                 { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
             ],
             context: "GTA 6 is rated M for Mature (17+). The videos warn about violence, sexual content, strong language, drugs and alcohol, and about GTA Online.",
-            instructions: "Write a guide for parents on your school website.\n\nWhat should a parent know before buying GTA 6?\n\nInclude:\n• what the rating means\n• 3 kinds of mature content\n• 2 rules for safer play",
+            instructions: "Write a guide for parents on your school website.\n\nWhat should a parent know before buying GTA 6?\n\nYou could include:\n• what the rating means\n• some kinds of mature content\n• a few tips for safer play",
             successCriteria: [
-                "Rating explained",
-                "3 kinds of content",
-                "2 rules for safer play"
+                "The rating explained",
+                "Some kinds of content",
+                "A few tips for safer play"
             ],
             questions: [],
             vocab: [
@@ -71,7 +71,7 @@ window.themeBasedGTA6 = {
         },
         {
             id: "opinion-under-17s-gta6",
-            title: "Opinion — should under-17s play GTA 6?",
+            title: "Opinion — should children under 17 play GTA 6?",
             watchLinks: [
                 { label: "Parent guide — violence and themes (0:52)", url: "https://youtu.be/YiPbMkWqzd4?t=52" },
                 { label: "ABC News — the M rating (0:43)", url: "https://youtu.be/lmZSJ-w0-PI?t=43" },
@@ -79,11 +79,11 @@ window.themeBasedGTA6 = {
                 { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
             ],
             context: "Some parents trust the rating; others decide child by child. Experts in the ABC clip advise against under-17s playing. A good opinion piece listens to both sides.",
-            instructions: "Write an opinion piece for your school magazine.\n\nShould under-17s be allowed to play GTA 6?\n\nInclude:\n• 2 reasons for and 2 against\n• your view\n• 1 family rule",
+            instructions: "Write an opinion piece for your school magazine.\n\nShould children under 17 be allowed to play GTA 6?\n\nYou could include:\n• a reason for and a reason against\n• what you think\n• a family rule you would suggest",
             successCriteria: [
-                "2 reasons for and 2 against",
-                "Your view",
-                "1 family rule"
+                "A reason for and a reason against",
+                "Your own view",
+                "A family rule"
             ],
             questions: [],
             vocab: [
@@ -109,12 +109,12 @@ window.themeBasedGTA6 = {
                 { label: "3:51 — Vantage Analytics", url: "https://youtu.be/kgUpNgCusLY?t=231" },
                 { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
             ],
-            context: "A viral video tells a first-person story about a Rockstar engineer who found a secret data pipeline. It names systems and clients, but the claims are not independently confirmed.",
-            instructions: "Write an article for your school magazine.\n\nIs the GTA 6 data-farming story fact or fiction?\n\nInclude:\n• 3 claims from the video\n• 2 fact-checking steps\n• your verdict and what would change it",
+            context: "A viral video tells a story about a Rockstar engineer who says he found a secret data pipeline. It names systems and clients, but the story is not proven.",
+            instructions: "Write an article for your school magazine.\n\nIs the GTA 6 data-farming story fact or fiction?\n\nYou could include:\n• some claims from the video\n• one way to check a claim\n• what you think, and why",
             successCriteria: [
-                "3 claims",
-                "2 fact-checking steps",
-                "A verdict and what would change it"
+                "Some claims from the video",
+                "One way to check a claim",
+                "What you think, and why"
             ],
             questions: [],
             vocab: [
@@ -139,10 +139,10 @@ window.themeBasedGTA6 = {
                 { label: "GTA 6 (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=GTA%206" }
             ],
             context: "Fans waited more than a decade for GTA 6. The recap shorts list the memes, consoles and world events from that time. A good blog post picks a few and explains why they matter.",
-            instructions: "Write a blog post for your class blog.\n\nWhat happened while the world waited for GTA 6?\n\nInclude:\n• 3 events from the wait\n• 1 way gaming changed\n• a funny last line",
+            instructions: "Write a blog post for your class blog.\n\nWhat happened while the world waited for GTA 6?\n\nYou could include:\n• some events from the wait\n• a way gaming changed\n• a funny last line",
             successCriteria: [
-                "3 events from the wait",
-                "1 change in gaming",
+                "Some events from the wait",
+                "A change in gaming",
                 "A funny last line"
             ],
             questions: [],
