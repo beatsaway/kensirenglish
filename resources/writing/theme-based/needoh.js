@@ -39,6 +39,36 @@ window.themeBasedNeeDoh = {
             ]
         },
         {
+            id: "article-real-world-uses-non-newtonian-fluids",
+            title: "Article — where are non-Newtonian fluids used?",
+            watchLinks: [
+                { label: "MIT — the science of cornstarch and water", url: "https://www.youtube.com/watch?v=mYTerCbDUzE" },
+                { label: "A liquid that turns solid under pressure — and its uses", url: "https://www.youtube.com/shorts/kETf9bGP1us" },
+                { label: "Non-Newtonian fluid on a speaker cone", url: "https://www.youtube.com/watch?v=3zoTKXXNQIU" },
+                { label: "NeeDoh (Six Hats)", url: "../../../6hats/6hatsdiscussion/index.html?topic=NeeDoh" }
+            ],
+            context: "Some non-Newtonian fluids get thicker when hit or squeezed fast. That makes them useful for absorbing impact. Scientists study them for protective materials such as padding and sports helmets, and MIT researchers say their model could help explore uses such as pothole fillings or bulletproof vests.",
+            instructions: "Write an article for your school magazine.\n\nWhere are non-Newtonian fluids used in real life?\n\nYou could include:\n• 2 examples of real-life uses\n• how the fluid helps in each example\n• one idea of your own",
+            successCriteria: [
+                "2 real-life uses",
+                "How the fluid helps",
+                "One idea of your own"
+            ],
+            questions: [],
+            vocab: [
+                { en: "application", cn: "應用" },
+                { en: "impact", cn: "撞擊" },
+                { en: "absorb", cn: "吸收" },
+                { en: "protective", cn: "保護的" },
+                { en: "padding", cn: "護墊" },
+                { en: "helmet", cn: "頭盔" },
+                { en: "material", cn: "材料" },
+                { en: "pressure", cn: "壓力" },
+                { en: "design", cn: "設計" },
+                { en: "mixture", cn: "混合物" }
+            ]
+        },
+        {
             id: "explanation-how-does-needoh-work",
             title: "Explanation — how does NeeDoh work?",
             watchLinks: [
